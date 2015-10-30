@@ -1,1 +1,1 @@
-![logos](https://github.com/SmarTS-Lab/iTesla_RaPId/wiki/logos.png) 
+[[/images/logos.png]] 
