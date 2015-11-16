@@ -4,7 +4,7 @@ This wiki is the main source of documentation for **developers** working with (o
 
 ## Quick navigation
 
-| About Snowplow             | Project & Community              | Setup Guide          | Technical Documentation                  |
+| About             | Project & Community              | Setup Guide          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
 | [[About RaPId|Rapid-overview]] | [[Project & Community|project-and-community]]       | [[User Documentation|User-doc-home]] | [[Technical Documentation|Tech-doc-home]]|
