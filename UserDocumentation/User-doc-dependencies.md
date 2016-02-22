@@ -22,12 +22,11 @@ RaPId has the following software requirements:
 ## Current FMU compability chart for RaPId
 
 
-
-FMU-version\Matlab-version | 64-bit Matlab R2015b | 32-bit Matlab 2012b
---|---|--
-Dymola 2016 32-bit|No|Yes<sup>[1](#foot1)</sup>
-Dymola 2016 64-bit|Yes<sup>[1](#foot1)</sup><sup>[2](#foot2)</sup>|Yes<sup>[1](#foot1)</sup><sup>[2](#foot2)</sup>
-JModelica.org|No|Yes
+| FMU-version \ Matlab-version | 64-bit Matlab R2015b | 32-bit Matlab 2012b |
+| ----------------| ---------------- | ---------------- |
+| Dymola 2016 32-bit | No | Yes<sup>[1](#foot1)</sup> |
+| Dymola 2016 64-bit | Yes<sup>[1](#foot1)</sup><sup>[2](#foot2)</sup> | Yes<sup>[1](#foot1)</sup><sup>[2](#foot2)</sup> |
+| JModelica.org | No | Yes |
 
 <a name="foot1">1</a>: Dymola generated FMUs may, for some users, yield lower performance and/or crashes due to the licence checking at each simulation.<br>
 <a name="foot2">2</a>: If the corresponding binary or binaries are selected in the FMI settings menu.
