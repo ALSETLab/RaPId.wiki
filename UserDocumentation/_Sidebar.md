@@ -1,14 +1,14 @@
-[**HOME**](Home) > [**User Documentation**](User-doc-home)
+[**HOME**](Home) > [**User Documentation**](User-Documentation-Home)
 
-[**User Documentation**](User-doc-home)
+[**User Documentation**](User-Documentation-Home)
 
-- [Page 1: Introduction] (User-doc-intro)
-- [Page 2: Dependencies] (User-doc-dependencies)
-- [Page 3: Installation] (User-doc-install)
-- [Page 4: Quick-start] (User-doc-quickstart)
-- [Page 5: Examples] (User-doc-examples)
-- [Page 6: Functionalities] (User-doc-funcs)
-- [Page 7: FMU Generation] (User-doc-fmu-gen)
+- [Page 1: Introduction] (User-Documentation-Introduction)
+- [Page 2: Dependencies] (User-Documentation-RaPId-Dependencies)
+- [Page 3: Installation] (User-Documentation-Installing-RaPId)
+- [Page 4: Quick-start] (User-Documentation-Quickstart-Guide)
+- [Page 5: Examples] (User-Documentation-Examples)
+- [Page 6: Functionalities] (User-Documentation-RaPId-Functionalities)
+- [Page 7: FMU Generation] (User-Documentation-FMU-Generation)
 
 
 <!--**Useful resources**  

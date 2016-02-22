@@ -7,7 +7,7 @@ This wiki is the main source of documentation for **developers** working with (o
 | About             | Project & Community              | Setup Guide          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
-| [[About RaPId|Rapid-overview]] | [[Project & Community|project-and-community]]       | [[User Documentation|User-doc-home]] | [[Technical Documentation|Tech-doc-home]]|
+| [[About RaPId|Rapid-overview]] | [[Project & Community|project-and-community]]       | [[User Documentation|User-Documentation-Home]] | [[Technical Documentation|Tech-doc-home]]|
 | Introducing RaPId - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running RaPId | Detailed technical documentation on RaPId and its algorithms |
 
 ## Questions or need help?

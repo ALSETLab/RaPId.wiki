@@ -2,4 +2,4 @@
 
 **RaPId** will attempt to tune the parameters of the model so as to obtain the best curve fitting between the outputs of the simulated and experimentally obtained measurements of the same outputs provided by the user. This is graphically depicted in the figure below (figure missing).
 
-### Sounds interesting? A more detailed introduction can be found in the [user documentation](https://github.com/SmarTS-Lab/iTesla_RaPId/wiki/User-doc-home).
+### Sounds interesting? A more detailed introduction can be found in the [user documentation](https://github.com/SmarTS-Lab/iTesla_RaPId/wiki/User-Documentation-Home).
